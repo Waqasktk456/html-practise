@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family:"Poppins";
+    background-color: #b1acac;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(200, 212, 221,0.3);
+    margin-bottom: 20px;
+    
+}
+.logo{
+    margin-top: 10px;
+    padding-left: 20px;
+}
+.logo img{
+    width: 80px;
+    height: 80px;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 40px;
+    list-style: none;
+    margin-right: 30px;
+}
+nav ul li a{
+text-decoration: none;
+color: black;
+font-size: 18px;
+font-weight: 500;
+
+}
+nav ul li a:link{
+    color:black
+}
+nav ul li a:visited{
+    color:rgb(8, 8, 8);
+}
+nav ul li a:hover{
+    color:grey;
+    text-decoration: underline;
+}
+nav ul li a:active{
+    color:green
+}
+
+nav ul li a i{
+    margin-right: 5px;
+}
+#Hero-section{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-width: 100vw;
+    max-width: 100vw;
+    margin-bottom: 10px;
+   
+    
+}
+#left-herosection{
+    min-width: 60%;
+    padding-left: 25px;
+}
+#main-heading{
+    font-family:"Roboto",;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+.main-para{
+    font-size: 16px;
+    max-width: 80%;
+    min-height: 80%;
+  
+    text-align: justify;
+    letter-spacing: 0.3px;
+}
+#right-herosection{
+    padding-right: 45px;
+}
+#right-herosection img{
+    border-radius: 30%;
+}
+#why-choose-us{
+    max-width: 100vw;
+}
+#why-choose-us h2{
+    text-align: center;
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: 15px;
+   
+    
+}
+#wcu-features{
+    display: flex;
+    justify-content: space-around;
+    align-content:space-between ;
+    flex-wrap: wrap;
+    max-width: 100%;
+    
+   
+}
+/* here is the css of feature div why choose us */
+#wcu-features div{
+    max-width: 25%;
+    margin-bottom: 30px;
+    background-color: rgb(236, 235, 229);
+    border-radius: 20px;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 5px 5px 5px 0px #312e2e;
+    
+}
+#wcu-features div:hover{
+    cursor: pointer;
+    scale:1.1;
+}
+#wcu-features div h2{
+    font-family: "Poppins";
+    font-size: 24px;
+    line-height: 40px;
+
+}
+#wcu-features div p{
+    max-width: 90%;
+    margin-bottom: 7px;
+}
+#wcu-features div img{
+    border-radius: 20px;
+    width: 250px;
+    height: 250px;
+}
+#classes-timetable{
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#classes-timetable table,th,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+#classes-timetable td,th{
+    padding: 5px;
+    text-align: center;
+}
+#classes-timetable thead{
+    height: 70px;
+    color: white;
+}
+#classes-timetable table thead:first-child{
+    background-color: rgb(89, 89, 110);
+}
+#classes-timetable td:first-child,#classes-timetable td:first-child{
+    background-color: rgb(115, 115, 131);
+    color:white;
+}
+#classes-timetable tr:hover{
+    background-color: orange;
+}
+#table-div{
+    overflow-x: auto;
+}
